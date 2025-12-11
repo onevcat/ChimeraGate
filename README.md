@@ -4,10 +4,13 @@
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue.svg)](https://www.typescriptlang.org/)
 
+![](https://github.com/user-attachments/assets/9ceb9a0c-07a2-45e0-b4a0-1360c27aad3b)
+
 **OpenAI API Compatible Gateway for Claude Agent SDK**
 
 [中文文档](README_CN.md)
 
+> [!WARNING]
 > ⚠️ **Disclaimer**
 >
 > This project is intended for **personal use only**. It is designed to help individual developers integrate Claude models into their local development workflow via an OpenAI-compatible interface.
