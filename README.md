@@ -8,6 +8,16 @@
 
 [中文文档](README_CN.md)
 
+> ⚠️ **Disclaimer**
+>
+> This project is intended for **personal use only**. It is designed to help individual developers integrate Claude models into their local development workflow via an OpenAI-compatible interface.
+>
+> - **Do not** use this project to provide services to third parties or for commercial purposes
+> - **Do not** redistribute or resell access to Claude models through this gateway
+> - Users are responsible for complying with [Anthropic's Terms of Service](https://www.anthropic.com/legal/commercial-terms) and all applicable laws and regulations
+>
+> The authors assume no liability for any misuse of this software.
+
 ChimeraGate is a lightweight local HTTP server that provides complete OpenAI API compatibility while internally routing all requests to the Claude Agent SDK. It serves as a drop-in replacement for OpenAI's API—simply change your `baseURL` and leverage Claude models seamlessly.
 
 ## Features
