@@ -36,7 +36,7 @@ ChimeraGate 是一个轻量级本地 HTTP 服务器，提供完整的 OpenAI API
 
 - Node.js 18+
 - npm 或 yarn
-- Anthropic API 密钥（用于 Claude Agent SDK）
+- Claude 订阅（Pro 或者 Max，用于 Claude Agent SDK）
 
 ### 安装
 

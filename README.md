@@ -36,7 +36,7 @@ ChimeraGate is a lightweight local HTTP server that provides complete OpenAI API
 
 - Node.js 18+
 - npm or yarn
-- Anthropic API key (configured for Claude Agent SDK)
+- Claude subscription (Pro or Max, configured for Claude Agent SDK)
 
 ### Installation
 
