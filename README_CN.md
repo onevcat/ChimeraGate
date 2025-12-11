@@ -18,7 +18,7 @@
 >
 > 作者不对本软件的任何滥用行为承担责任。
 
-ChimeraGate 是一个轻量级本地 HTTP 服务器，提供完整的 OpenAI API 兼容性，同时在内部将所有请求路由到 Claude Agent SDK。它可以作为 OpenAI API 的直接替代品——只需更改 `baseURL`，即可无缝使用 Claude 模型。
+ChimeraGate 是一个轻量级本地 HTTP 服务器，提供完整的 OpenAI API 兼容性，同时在内部将所有请求路由到 Claude Agent SDK。它可以作为 OpenAI API 的直接替代品——只需更改 `baseURL`，即可以 API 的方式无缝使用 Claude 订阅计划中的模型。
 
 ## 特性
 
