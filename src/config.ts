@@ -8,7 +8,7 @@ export interface Config {
 }
 
 export const config: Config = {
-  port: parseInt(process.env.CHIMERA_PORT || '3000', 10),
+  port: parseInt(process.env.CHIMERA_PORT || '3721', 10),
   apiKey: process.env.CHIMERA_API_KEY || 'chimera-key-123',
   defaultModel: process.env.CHIMERA_DEFAULT_MODEL || 'claude-sonnet-4-5',
   debug: process.env.CHIMERA_DEBUG === 'true',
