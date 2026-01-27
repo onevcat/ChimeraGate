@@ -20,7 +20,7 @@
   "dependencies": {
     "@anthropic-ai/claude-code": "^1.0.3",
     "@hono/node-server": "^1.13.0",
-    "hono": "^4.6.0"
+    "hono": "^4.11.7"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
